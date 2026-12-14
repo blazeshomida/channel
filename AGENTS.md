@@ -2,35 +2,14 @@
 
 ## Project Overview
 
-This repository follows Blaze's engineering handbook for reusable coding, documentation, workflow, and release standards.
-
-Use this file for repository-specific instructions. Use the handbook as the canonical source for reusable standards unless this repository explicitly overrides them.
-
 This repository is the workspace for `@blazeshomida/channel`, a typed message channel package for workers and other transports. The package is currently private while the API is being explored.
 
 Use `LANGUAGE.md` as the canonical vocabulary for public APIs, JSDoc, guides, examples, tests, and
 issues.
 
-## Handbook References
+## Shared engineering guidance
 
-Primary handbook:
-
-- Handbook: https://github.com/blazeshomida/handbook
-- Standards: https://github.com/blazeshomida/handbook/tree/main/standards
-- Templates: https://github.com/blazeshomida/handbook/tree/main/templates
-
-Use the most relevant standard before making broad changes:
-
-- TypeScript: https://github.com/blazeshomida/handbook/blob/main/standards/code/typescript.md
-- JavaScript: https://github.com/blazeshomida/handbook/blob/main/standards/code/javascript.md
-- Code documentation: https://github.com/blazeshomida/handbook/blob/main/standards/code/documentation.md
-- Tooling: https://github.com/blazeshomida/handbook/blob/main/standards/tooling.md
-- Commits: https://github.com/blazeshomida/handbook/blob/main/standards/workflow/commits.md
-- Pull requests: https://github.com/blazeshomida/handbook/blob/main/standards/workflow/pull-requests.md
-- Changesets: https://github.com/blazeshomida/handbook/blob/main/standards/workflow/changesets.md
-- Releases: https://github.com/blazeshomida/handbook/blob/main/standards/workflow/releases.md
-
-If internet access is unavailable, follow the critical rules in this file.
+Use this repository’s instructions, tooling configuration, and checked-in templates. Keep TypeScript strict, document public contracts and failure modes, and run the applicable local checks before review. Keep commits scoped and PRs focused. Existing release configuration and authorization requirements remain in force. No external reference is required to work on this project.
 
 ## Workspace
 
@@ -280,7 +259,7 @@ Do not add root exports casually. Public API boundaries should stay explicit and
 
 ## TypeScript Rules
 
-Follow the handbook TypeScript standard.
+Use the local TypeScript rules below.
 
 Critical defaults:
 
@@ -332,7 +311,7 @@ For this package, public API changes include:
 
 ## Documentation
 
-Follow the handbook code documentation standard.
+Document public contracts using the local rules below.
 
 Document public API behavior when names and types are not enough, especially:
 
@@ -372,7 +351,7 @@ If tests do not exist for the touched area, say that clearly and explain what wa
 
 ## Commits
 
-Follow the handbook commit standard.
+Follow the local commit format below.
 
 Before suggesting a commit message:
 
@@ -398,7 +377,7 @@ Preferred scopes for this repository include:
 
 ## Pull Requests
 
-Follow the handbook pull request standard.
+Follow the checked-in pull request template and local review rules.
 
 A good PR summary should include:
 
